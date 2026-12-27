@@ -34,8 +34,8 @@
     '<a class="skip-link" href="#main">' + t.skip + "</a>" +
     '<div class="wrap"><a class="brand" href="' + home + 'index.html">Maru Korea<small>' + t.tag + "</small></a>" +
     '<nav class="site-nav" aria-label="' + t.nav + '">' +
-    link(list, t.posts) + link(list + "?category=history", t.history) + link(list + "?category=people", t.people) +
-    link(list + "?category=heritage", t.heritage) + link(list + "?category=everyday", t.everyday) + link(list + "?category=place", t.place) + link(root + "pages/about.html" + t.authorId, t.author) +
+    link(root + "pages/about.html" + t.authorId, t.author) + link(list, t.posts) + link(list + "?category=history", t.history) + link(list + "?category=people", t.people) +
+    link(list + "?category=heritage", t.heritage) + link(list + "?category=everyday", t.everyday) + link(list + "?category=place", t.place) +
     '<a class="lang-switch" lang="' + (en ? "ko" : "en") + '" hreflang="' + (en ? "ko" : "en") + '" href="' + other() + '">' +
     (en ? "한국어" : "English") + "</a></nav></div><div class=\"maru-strip\" aria-hidden=\"true\"></div>";
   body.insertBefore(header, body.firstChild);
