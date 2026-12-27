@@ -1,0 +1,66 @@
+/* Shared header, footer, language switch, list filter. Bump ?v=N on every page when this changes. */
+(function () {
+  "use strict";
+  var body = document.body;
+  var root = body.dataset.root || "";            // path from this page to docs/
+  var page = body.dataset.page || "";
+  var en = document.documentElement.lang === "en";
+  var langs = (body.dataset.availableLanguages || "ko").split(",");
+  var home = root + (en ? "en/" : "");
+  var t = en ? {
+    skip: "Skip to content", tag: "Korean history and culture, explained",
+    nav: "Main", posts: "All articles", history: "History", heritage: "Heritage", everyday: "Everyday Culture",
+    about: "About", contact: "Contact", privacy: "Privacy", note: "Written from official and primary sources.", hash: "#en"
+  } : {
+    skip: "본문 바로가기", tag: "외국인을 위한 한국 역사·문화 이야기",
+    nav: "주 메뉴", posts: "전체 글", history: "역사", heritage: "문화유산", everyday: "생활문화",
+    about: "소개", contact: "문의", privacy: "개인정보", note: "공식·1차 자료를 확인하고 씁니다.", hash: ""
+  };
+
+  function link(href, text, cls) {
+    return '<a href="' + href + '"' + (cls ? ' class="' + cls + '"' : "") + ">" + text + "</a>";
+  }
+  function other() {
+    if (langs.indexOf(en ? "ko" : "en") < 0) return en ? root + "index.html" : root + "en/index.html";
+    if (page === "home") return en ? root + "index.html" : root + "en/index.html";
+    var file = page === "posts" ? "index.html" + location.search : page + ".html";
+    return root + (en ? "" : "en/") + "posts/" + file;
+  }
+
+  var list = home + "posts/index.html";
+  var header = document.createElement("header");
+  header.className = "site-header";
+  header.innerHTML =
+    '<a class="skip-link" href="#main">' + t.skip + "</a>" +
+    '<div class="wrap"><a class="brand" href="' + home + 'index.html">Maru Korea<small>' + t.tag + "</small></a>" +
+    '<nav class="site-nav" aria-label="' + t.nav + '">' +
+    link(list, t.posts) + link(list + "?category=history", t.history) +
+    link(list + "?category=heritage", t.heritage) + link(list + "?category=everyday", t.everyday) +
+    '<a class="lang-switch" lang="' + (en ? "ko" : "en") + '" hreflang="' + (en ? "ko" : "en") + '" href="' + other() + '">' +
+    (en ? "한국어" : "English") + "</a></nav></div><div class=\"maru-strip\" aria-hidden=\"true\"></div>";
+  body.insertBefore(header, body.firstChild);
+  var main = document.querySelector("main");
+  if (main) { main.id = "main"; main.tabIndex = -1; main.style.outline = "none"; }
+
+  var footer = document.createElement("footer");
+  footer.className = "site-footer";
+  footer.innerHTML = '<div class="wrap"><p><strong>Maru Korea</strong><br>' + t.note + "</p><p>" +
+    link(root + "pages/about.html" + t.hash, t.about) + link(root + "pages/contact.html" + t.hash, t.contact) +
+    link(root + "pages/privacy.html" + t.hash, t.privacy) + "</p></div>";
+  body.appendChild(footer);
+
+  // Article lists: ?category=<slug>
+  if (page === "posts") {
+    var cat = new URLSearchParams(location.search).get("category") || "";
+    var tabs = document.querySelectorAll(".filters a");
+    if (![].some.call(tabs, function (a) { return a.dataset.category === cat; })) cat = "";
+    var shown = 0;
+    document.querySelectorAll(".card[data-category]").forEach(function (c) {
+      c.hidden = !!cat && c.dataset.category !== cat;
+      if (!c.hidden) shown++;
+    });
+    tabs.forEach(function (a) { if (a.dataset.category === cat) a.setAttribute("aria-current", "page"); });
+    var empty = document.querySelector(".list-empty");
+    if (empty) empty.hidden = shown > 0;
+  }
+})();

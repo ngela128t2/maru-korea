@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "hangul-28-letters",
+    "ts": "2026-12-27T11",
+    "img": "hangul-28-letters-photo.webp",
+    "ko": {
+      "kicker": [
+        "역사",
+        "한글"
+      ],
+      "cat": "역사 · 한글",
+      "title": "한글은 어떻게 스물여덟 글자로 태어났나",
+      "lead": "서울의 간판에서 만나는 네모난 글자에는 만든 사람과 만든 해, 만든 방법을 적은 기록이 남아 있다. 실록과 책 한 권을 따라 글자의 모양을 읽는다.",
+      "desc": "세종이 만든 스물여덟 글자는 말소리를 내는 입의 모양에서 출발했다.",
+      "date": "2026.12.27"
+    },
+    "en": {
+      "kicker": [
+        "History",
+        "Hangul"
+      ],
+      "cat": "History · Hangul",
+      "title": "How Hangul Began with Twenty-Eight Letters",
+      "lead": "The square letters on Seoul's shop signs come with something rare: a record of who made them, when, and how. The royal annals and one printed book explain their shapes.",
+      "desc": "King Sejong's twenty-eight letters started from the shape of the speaking mouth.",
+      "date": "27 Dec 2026"
+    }
+  }
+]
