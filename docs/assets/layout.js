@@ -9,11 +9,11 @@
   var home = root + (en ? "en/" : "");
   var t = en ? {
     skip: "Skip to content", tag: "Korean history and culture, explained",
-    nav: "Main", posts: "All articles", history: "History", heritage: "Heritage", everyday: "Everyday Culture",
+    nav: "Main", posts: "All articles", history: "History", people: "People", heritage: "Heritage", everyday: "Everyday Culture",
     about: "About", contact: "Contact", privacy: "Privacy", note: "Written from official and primary sources.", hash: "#en"
   } : {
     skip: "본문 바로가기", tag: "한국이 궁금한 분들을 위한 역사·문화 이야기",
-    nav: "주 메뉴", posts: "전체 글", history: "역사", heritage: "문화유산", everyday: "생활문화",
+    nav: "주 메뉴", posts: "전체 글", history: "역사", people: "인물", heritage: "문화유산", everyday: "생활문화",
     about: "소개", contact: "문의", privacy: "개인정보", note: "공식·1차 자료를 확인하고 씁니다.", hash: ""
   };
 
@@ -34,7 +34,7 @@
     '<a class="skip-link" href="#main">' + t.skip + "</a>" +
     '<div class="wrap"><a class="brand" href="' + home + 'index.html">Maru Korea<small>' + t.tag + "</small></a>" +
     '<nav class="site-nav" aria-label="' + t.nav + '">' +
-    link(list, t.posts) + link(list + "?category=history", t.history) +
+    link(list, t.posts) + link(list + "?category=history", t.history) + link(list + "?category=people", t.people) +
     link(list + "?category=heritage", t.heritage) + link(list + "?category=everyday", t.everyday) +
     '<a class="lang-switch" lang="' + (en ? "ko" : "en") + '" hreflang="' + (en ? "ko" : "en") + '" href="' + other() + '">' +
     (en ? "한국어" : "English") + "</a></nav></div><div class=\"maru-strip\" aria-hidden=\"true\"></div>";

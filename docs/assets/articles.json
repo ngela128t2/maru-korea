@@ -1,5 +1,26 @@
 [
   {
+    "slug": "wang-geon",
+    "ts": "2026-12-27T12",
+    "img": "wang-geon-photo.jpg",
+    "ko": {
+      "kicker": ["인물", "고려"],
+      "cat": "인물 · 고려",
+      "title": "왕건, 갈라진 땅을 다시 하나로 묶은 사람",
+      "lead": "‘코리아’라는 이름은 고려에서 왔다. 그 고려를 세운 왕건은 한때 남의 장수였고, 목숨만 겨우 건진 패배도 겪었다. 그가 마지막 승자가 된 길을 따라간다.",
+      "desc": "큰 패배를 딛고 사람을 얻어 고려를 세운 임금의 이야기.",
+      "date": "2026.12.27"
+    },
+    "en": {
+      "kicker": ["People", "Goryeo"],
+      "cat": "People · Goryeo",
+      "title": "Wang Geon, the Man Who Put a Divided Land Back Together",
+      "lead": "The name “Korea” comes from Goryeo. The man who founded that kingdom began as another ruler's general, and once barely escaped a battle with his life.",
+      "desc": "The founder of Goryeo recovered from a crushing defeat by winning people over.",
+      "date": "27 Dec 2026"
+    }
+  },
+  {
     "slug": "hangul-28-letters",
     "ts": "2026-12-27T11",
     "img": "hangul-28-letters-photo.webp",

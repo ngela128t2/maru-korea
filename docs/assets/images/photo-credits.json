@@ -1,5 +1,23 @@
 [
   {
+    "asset": "wang-geon-photo.jpg",
+    "descriptionKo": "풀밭 위에 줄지어 놓인 개태사 터의 네모난 석재들",
+    "descriptionEn": "Rows of squared stone blocks laid out on the grass at the Gaetaesa temple site",
+    "author": "문화재청",
+    "source": "https://commons.wikimedia.org/wiki/File:%EA%B0%9C%ED%83%9C%EC%82%AC%EC%A7%80_(1).jpg",
+    "license": "KOGL Type 1",
+    "licenseUrl": "http://www.kogl.or.kr/info/licenseType1.do"
+  },
+  {
+    "asset": "maru-mandaeru-photo.jpg",
+    "descriptionKo": "나무 마루에 앉은 눈높이에서 본 풍경: 굵은 기둥과 난간 너머로 분홍 꽃과 초록 산이 보인다",
+    "descriptionEn": "The view from a seat on a wooden maru: thick pillars and a low railing, with pink blossom and a green mountain beyond",
+    "author": "Ahn seung nam",
+    "source": "https://commons.wikimedia.org/wiki/File:%EB%B3%91%EC%82%B0%EC%84%9C%EC%9B%90_%EB%A7%8C%EB%8C%80%EB%A3%A8-1.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
     "asset": "hangul-28-letters-photo.webp",
     "descriptionKo": "초록 바탕의 기본 자음 다섯 글자 ㄱ, ㄴ, ㅁ, ㅅ, ㅇ과 그 아래 놓인 기본 모음: 둥근 점, 가로선, 세로선",
     "descriptionEn": "The five base consonants ㄱ, ㄴ, ㅁ, ㅅ, ㅇ on green, above the three basic vowels: a round dot, a flat line and an upright line",
