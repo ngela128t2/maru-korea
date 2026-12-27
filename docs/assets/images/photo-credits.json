@@ -1,5 +1,14 @@
 [
   {
+    "asset": "gyeongbokgung-photo.jpg",
+    "descriptionKo": "잔잔한 연못에 비친 넓은 기와 누각, 아래층에 줄지어 선 하얀 돌기둥과 뒤편의 산",
+    "descriptionEn": "A broad tiled pavilion on rows of pale stone pillars, reflected in a still pond, with a mountain behind",
+    "author": "Frank Schulenburg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gyeonghoeru_(Royal_Banquet_Hall)_at_Gyeongbokgung_Palace,_Seoul.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
     "asset": "sungnyemun-photo.jpg",
     "descriptionKo": "돌로 쌓은 성문 위에 선 두 층의 기와 누각, 뒤로 하얀 고층 건물과 파란 하늘",
     "descriptionEn": "A two-storey tiled pavilion on a stone gate, with a white office tower and blue sky behind",

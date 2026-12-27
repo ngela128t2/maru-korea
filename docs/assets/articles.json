@@ -1,5 +1,26 @@
 [
   {
+    "slug": "gyeongbokgung",
+    "ts": "2026-12-28T09",
+    "img": "gyeongbokgung-photo.jpg",
+    "ko": {
+      "kicker": ["장소", "서울"],
+      "cat": "장소 · 서울",
+      "title": "경복궁, 270년 동안 비어 있던 으뜸 궁궐",
+      "lead": "조선에서 으뜸가는 궁궐은 왕조의 절반이 넘는 세월을 빈터로 보냈습니다. 그동안 연못가에는 돌기둥만 서 있었습니다.",
+      "desc": "술자리에서 이름을 얻은 궁궐이 불타고, 비고, 다시 서기까지.",
+      "date": "2026.12.28"
+    },
+    "en": {
+      "kicker": ["Places", "Seoul"],
+      "cat": "Places · Seoul",
+      "title": "Gyeongbokgung, the Great Palace That Lay Empty for 270 Years",
+      "lead": "The greatest palace of the Joseon kingdom spent more than half the dynasty as an empty lot. For all that time, bare stone pillars stood by the pond.",
+      "desc": "Named at a feast, burned, left empty and built again: the story of Seoul's main palace.",
+      "date": "28 Dec 2026"
+    }
+  },
+  {
     "slug": "sungnyemun",
     "ts": "2026-12-27T20",
     "img": "sungnyemun-photo.jpg",

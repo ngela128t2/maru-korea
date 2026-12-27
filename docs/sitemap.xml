@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://marustories.com/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://marustories.com/en/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://marustories.com/posts/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://marustories.com/en/posts/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://marustories.com/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://marustories.com/en/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://marustories.com/posts/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://marustories.com/en/posts/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://marustories.com/posts/hangul-28-letters.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://marustories.com/en/posts/hangul-28-letters.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://marustories.com/posts/wang-geon.html</loc><lastmod>2026-12-27</lastmod></url>
@@ -24,4 +24,6 @@
   <url><loc>https://marustories.com/en/posts/tripitaka-koreana.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://marustories.com/posts/ondol.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://marustories.com/en/posts/ondol.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://marustories.com/posts/gyeongbokgung.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://marustories.com/en/posts/gyeongbokgung.html</loc><lastmod>2026-12-28</lastmod></url>
 </urlset>
