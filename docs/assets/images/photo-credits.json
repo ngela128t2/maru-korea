@@ -1,5 +1,77 @@
 [
   {
+    "asset": "sungnyemun-photo.jpg",
+    "descriptionKo": "돌로 쌓은 성문 위에 선 두 층의 기와 누각, 뒤로 하얀 고층 건물과 파란 하늘",
+    "descriptionEn": "A two-storey tiled pavilion on a stone gate, with a white office tower and blue sky behind",
+    "author": "lwy",
+    "source": "https://commons.wikimedia.org/wiki/File:Korea-Seoul-Namdaemun-Sungnyemun-12.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "asset": "strife-of-princes-photo.jpg",
+    "descriptionKo": "잔디 위에 선 돌사람과 돌짐승, 그 뒤로 나란한 두 봉분과 소나무 숲",
+    "descriptionEn": "Stone figures and animals on grass before two burial mounds and a pine forest",
+    "author": "Noh Mun Duek",
+    "source": "https://commons.wikimedia.org/wiki/File:Heolleung_Royal_Tomb_(%ED%97%8C%EB%8A%A5).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "asset": "moon-jar-photo.jpg",
+    "descriptionKo": "짙은 회청색 배경 앞에 놓인 크고 둥근 흰 항아리",
+    "descriptionEn": "A large round white jar against a dark blue-grey background",
+    "author": "National Museum of Korea",
+    "source": "https://commons.wikimedia.org/wiki/File:White_Porcelain_Moon_Jar_(National_Treasure_No._262)_01.jpg",
+    "license": "KOGL Type 1",
+    "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do"
+  },
+  {
+    "asset": "changdeokgung-huwon-photo.jpg",
+    "descriptionKo": "붉은 단풍 숲을 배경으로 연못가에 선 작은 정자",
+    "descriptionEn": "A small pavilion at the edge of a pond, backed by red autumn trees",
+    "author": "Cultural Heritage Administration of Korea",
+    "source": "https://commons.wikimedia.org/wiki/File:%EC%B0%BD%EB%8D%95%EA%B6%81_%EB%B6%80%EC%9A%A9%EC%A0%95_%EC%A0%84%EA%B2%BD_(2012).jpg",
+    "license": "KOGL Type 1",
+    "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do"
+  },
+  {
+    "asset": "jang-yeong-sil-photo.jpg",
+    "descriptionKo": "안쪽에 금빛 눈금이 그어진 검은 솥 모양의 해시계와 뾰족한 바늘",
+    "descriptionEn": "A dark bowl-shaped sundial with fine gold lines inside and a pointed gnomon",
+    "author": "Carla Antonini",
+    "source": "https://commons.wikimedia.org/wiki/File:Changdeokgung_solar_watch.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "asset": "kimjang-photo.jpg",
+    "descriptionKo": "기와 담장 안에 줄지어 놓인 갈색 옹기 항아리들",
+    "descriptionEn": "Rows of brown earthenware jars inside a tiled wall",
+    "author": "Adbar",
+    "source": "https://commons.wikimedia.org/wiki/File:Jangdokdae_Gyeongbokgung.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "asset": "tripitaka-koreana-photo.jpg",
+    "descriptionKo": "나무 선반에 빽빽이 꽂힌 경판과 창살 사이로 햇빛이 드는 긴 복도",
+    "descriptionEn": "Woodblocks packed on wooden shelves along a corridor lit through lattice windows",
+    "author": "Bernard Gagnon",
+    "source": "https://commons.wikimedia.org/wiki/File:Tripitaka_Koreana_02.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "asset": "ondol-photo.jpg",
+    "descriptionKo": "돌과 흙으로 만든 부뚜막에 걸린 가마솥, 돌 굴뚝에서 오르는 연기",
+    "descriptionEn": "Iron pots on a stone and clay hearth, with smoke rising from a stone chimney",
+    "author": "Kim Dae Jeung",
+    "source": "https://commons.wikimedia.org/wiki/File:Buttumak.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
     "asset": "wang-geon-tomb-photo.jpg",
     "descriptionKo": "투구와 갑옷 차림으로 칼을 짚고 선 장수 석상들, 뒤로 기와지붕과 숲이 보인다",
     "descriptionEn": "Stone statues of generals in helmets and armour, with a tiled roof and trees behind them",

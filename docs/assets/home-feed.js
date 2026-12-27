@@ -55,11 +55,11 @@
       el("p", "deck", item[lang].lead), el("p", "meta", item[lang].date));
     return [pic, txt];
   }
-  function card(item, credits, withImage) {
+  function card(item, credits) {
     var a = el("article", "card");
-    if (withImage) a.append(image(item, credits));
+    a.append(image(item, credits));
     a.append(el("p", "journal-kicker", item[lang].cat), heading("h3", item),
-      el("p", "desc", item[lang].desc), el("p", "meta", item[lang].date));
+      el("p", "desc", item[lang].desc));
     return a;
   }
   function fill(id, nodes) {
@@ -81,7 +81,6 @@
     var credits = {};
     res[1].forEach(function (c) { credits[c.asset] = c; });
     fill("feed-lead", lead(items[0], credits));
-    fill("feed-agenda", items.slice(1, 3).map(function (i) { return card(i, credits, false); }));
-    fill("feed-latest", items.slice(3, 9).map(function (i) { return card(i, credits, true); }));
+    fill("feed-latest", items.slice(1, 10).map(function (i) { return card(i, credits); }));
   }).catch(function (e) { console.warn("home feed: keeping static content", e); });
 })();

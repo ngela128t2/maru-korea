@@ -34,7 +34,7 @@ a { color: var(--pine); text-underline-offset: .2em; text-decoration-thickness: 
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 3px solid var(--seal); outline-offset: 3px; }
 
-.wrap { width: min(1200px, 100% - 2.5rem); margin-inline: auto; }
+.wrap { width: min(1040px, 100% - 2.5rem); margin-inline: auto; }
 .skip-link { position: absolute; left: -999px; top: 0; background: var(--ink); color: #fff; padding: .6rem 1rem; z-index: 9; }
 .skip-link:focus { left: 0; }
 
@@ -43,7 +43,7 @@ a:hover { text-decoration-thickness: 2px; }
 .site-header .wrap { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 2rem; padding-bottom: .9rem; }
 .brand { font-weight: 700; font-size: 1.6rem; line-height: 1.2; color: var(--ink); text-decoration: none; }
 .brand small { font: 400 .875rem/1.4 var(--sans); color: var(--soft); margin-left: .6rem; }
-.site-nav { display: flex; flex-wrap: wrap; gap: 0 1.4rem; margin-left: auto; font: 500 .9375rem/1.4 var(--sans); }
+.site-nav { display: flex; flex-wrap: wrap; gap: 0 1.15rem; margin-left: auto; font: 500 .9375rem/1.4 var(--sans); }
 .site-nav a { color: var(--ink); text-decoration: none; padding: .5rem 0; }
 .site-nav a:hover, .site-nav a[aria-current] { color: var(--pine); text-decoration: underline; text-decoration-thickness: 2px; }
 .lang-switch { border-left: 1px solid var(--line); padding-left: 1.4rem !important; }
