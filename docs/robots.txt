@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ngela128t2.github.io/maru-korea/sitemap.xml
+Sitemap: https://marustories.com/sitemap.xml
