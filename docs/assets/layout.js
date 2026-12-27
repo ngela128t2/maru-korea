@@ -12,7 +12,7 @@
     nav: "Main", posts: "All articles", history: "History", heritage: "Heritage", everyday: "Everyday Culture",
     about: "About", contact: "Contact", privacy: "Privacy", note: "Written from official and primary sources.", hash: "#en"
   } : {
-    skip: "본문 바로가기", tag: "외국인을 위한 한국 역사·문화 이야기",
+    skip: "본문 바로가기", tag: "한국이 궁금한 분들을 위한 역사·문화 이야기",
     nav: "주 메뉴", posts: "전체 글", history: "역사", heritage: "문화유산", everyday: "생활문화",
     about: "소개", contact: "문의", privacy: "개인정보", note: "공식·1차 자료를 확인하고 씁니다.", hash: ""
   };
