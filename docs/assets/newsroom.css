@@ -24,7 +24,7 @@
 .rooms .wrap { padding-block: 2.4rem 2.6rem; }
 .rooms > .wrap > p { max-width: 44rem; }
 .maru-view { margin: 1.8rem 0 0; }
-.maru-view img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.maru-view img { width: 100%; aspect-ratio: 21 / 9; object-fit: cover; object-position: bottom; }
 .maru-view figcaption { margin-top: .5rem; font: 400 .8125rem/1.5 var(--sans); color: var(--soft); }
 .maru-view a { color: inherit; }
 .room-list { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.75rem 2.5rem; margin-top: 1.8rem; }
@@ -42,5 +42,6 @@
   .cards, .room-list { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 640px) {
+  .maru-view img { aspect-ratio: 16 / 9; }
   .agenda, .cards, .room-list { grid-template-columns: 1fr; }
 }
