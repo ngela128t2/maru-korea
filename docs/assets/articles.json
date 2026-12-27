@@ -7,7 +7,7 @@
       "kicker": ["장소", "서울"],
       "cat": "장소 · 서울",
       "title": "숭례문, 불탄 뒤 다시 선 서울의 남쪽 문",
-      "lead": "서울 한복판, 높은 건물과 찻길 사이에 600년 된 성문이 서 있다. 2008년 겨울밤 불길에 무너졌던 문이다. 이 문은 어떻게 다시 섰을까.",
+      "lead": "불을 막으려고 현판까지 세로로 단 문이 있습니다. 어느 겨울밤, 바로 그 문에 불이 났습니다.",
       "desc": "600년을 버틴 성문이 하룻밤에 타고, 5년 만에 돌아왔다.",
       "date": "2026.12.27"
     },
@@ -15,7 +15,7 @@
       "kicker": ["Places", "Seoul"],
       "cat": "Places · Seoul",
       "title": "Sungnyemun, the Southern Gate That Came Back from the Fire",
-      "lead": "In the middle of Seoul, among office towers and traffic, stands a city gate more than six hundred years old. One winter night in 2008 it collapsed in flames. This is how it came to stand again.",
+      "lead": "This gate wears its name upright to keep fire away. Then, one winter night, the gate itself caught fire.",
       "desc": "A gate that stood for six centuries burned in one night, and took five years to return.",
       "date": "27 Dec 2026"
     }
@@ -28,7 +28,7 @@
       "kicker": ["역사", "조선"],
       "cat": "역사 · 조선",
       "title": "왕자의 난, 형제가 칼을 겨눈 조선의 첫 10년",
-      "lead": "나라를 함께 세운 아들은 상을 받지 못했고, 왕위는 막내에게 돌아갔다. 조선이 선 지 6년, 왕의 아들들이 서로에게 칼을 겨누었다.",
+      "lead": "조선의 첫 임금은 남편을 잃은 딸의 머리를 제 손으로 깎았습니다. 그 비극을 부른 사람은 그의 아들이었습니다.",
       "desc": "나라를 세운 공은 컸지만 상은 없었다. 이방원이 왕이 되기까지.",
       "date": "2026.12.27"
     },
@@ -36,7 +36,7 @@
       "kicker": ["History", "Joseon"],
       "cat": "History · Joseon",
       "title": "The Strife of Princes: Brothers at War in a New Kingdom",
-      "lead": "The son who had helped to build the kingdom got no reward, and the throne was promised to the youngest. Six years after Joseon was founded, the king's sons turned on one another.",
+      "lead": "The first king of Joseon cut his widowed daughter's hair with his own hands. The man who had brought this on the family was his son.",
       "desc": "He helped found a kingdom and was passed over. How Yi Bang-won became king.",
       "date": "27 Dec 2026"
     }
@@ -49,7 +49,7 @@
       "kicker": ["문화유산", "백자"],
       "cat": "문화유산 · 백자",
       "title": "달항아리, 완벽하지 않아서 아름다운 그릇",
-      "lead": "무늬도 없고 완전히 둥글지도 않다. 그런데 사람들은 이 하얀 항아리 앞에서 오래 머문다. 조선의 도공은 왜 이런 그릇을 만들었을까.",
+      "lead": "무늬도 없고, 완전히 둥글지도 않습니다. 가운데에는 이어 붙인 자국까지 남아 있습니다. 그런데 사람들은 이 항아리 앞에서 오래 머뭅니다.",
       "desc": "무늬도 없고 똑바로 둥글지도 않은 항아리가 오래 사랑받는 까닭.",
       "date": "2026.12.27"
     },
@@ -57,7 +57,7 @@
       "kicker": ["Heritage", "Porcelain"],
       "cat": "Heritage · Porcelain",
       "title": "The Moon Jar: Beautiful Because It Is Not Perfect",
-      "lead": "It has no pattern, and it is not quite round. Yet people stand in front of this white jar for a long time. Why did Joseon potters make it this way?",
+      "lead": "It has no pattern, it is not quite round, and sometimes you can see where it was stuck together. Yet people stand in front of this jar for a long time.",
       "desc": "No pattern, not quite round: why this white jar has been loved for so long.",
       "date": "27 Dec 2026"
     }
@@ -70,7 +70,7 @@
       "kicker": ["장소", "서울"],
       "cat": "장소 · 서울",
       "title": "창덕궁 후원, 임금이 숨을 고르던 숲",
-      "lead": "궁궐 뒤 숲길로 들어서면 네모난 연못과 작은 정자가 나타난다. 잔치 자리였고 도서관이었고, 임금이 혼자 숨을 고르던 곳이다.",
+      "lead": "이 정원에는 한눈에 다 보이는 자리가 없습니다. 고개를 하나 넘어야 다음 연못이 나타납니다.",
       "desc": "산을 깎지 않고 지은 왕실 정원. 연못과 정조의 도서관을 걷는다.",
       "date": "2026.12.27"
     },
@@ -78,7 +78,7 @@
       "kicker": ["Places", "Seoul"],
       "cat": "Places · Seoul",
       "title": "The Garden Behind Changdeokgung, Where Kings Caught Their Breath",
-      "lead": "Take the wooded path behind the palace and you come to a square pond with a small pavilion. Kings held banquets here, kept a library here, and came here to be alone.",
+      "lead": "There is no spot from which you can see this whole garden. You have to cross a rise before the next pond appears.",
       "desc": "A royal garden that follows the mountain, with a lotus pond and a king's library.",
       "date": "27 Dec 2026"
     }
@@ -91,7 +91,7 @@
       "kicker": ["인물", "조선"],
       "cat": "인물 · 조선",
       "title": "장영실, 노비에서 궁궐의 과학자로",
-      "lead": "부산 동래의 관청 노비가 임금의 물시계를 만들고 높은 벼슬에 올랐다. 그러나 가마 하나가 부서진 뒤, 그의 이름은 기록에서 사라진다.",
+      "lead": "노비로 태어나 임금의 시계를 만들었습니다. 그리고 가마 하나가 부서진 뒤, 역사에서 사라졌습니다.",
       "desc": "스스로 시간을 알리는 물시계를 만든 사람은 관청의 노비였다.",
       "date": "2026.12.27"
     },
@@ -99,7 +99,7 @@
       "kicker": ["People", "Joseon"],
       "cat": "People · Joseon",
       "title": "Jang Yeong-sil, from Government Slave to Royal Engineer",
-      "lead": "A slave at a local government office built the king's water clock and rose to high rank. Then a royal carriage broke, and his name disappears from the records.",
+      "lead": "He was born a slave and built the king's clock. Then a carriage broke, and he vanished from history.",
       "desc": "The man who built a clock that struck by itself had been a government slave.",
       "date": "27 Dec 2026"
     }
@@ -112,7 +112,7 @@
       "kicker": ["생활문화", "음식"],
       "cat": "생활문화 · 음식",
       "title": "김장, 겨울을 함께 담그는 날",
-      "lead": "늦가을 어느 날, 흩어져 살던 가족이 배추를 앞에 두고 모인다. 겨우내 먹을 김치를 함께 담그는 날, 김장이다.",
+      "lead": "한국에는 김치 담그기 좋은 날을 알려 주는 예보가 있습니다. 배추 앞에 온 가족이 모이는 날, 김장입니다.",
       "desc": "배추를 절이고 김치를 나누는 늦가을의 이틀.",
       "date": "2026.12.27"
     },
@@ -120,7 +120,7 @@
       "kicker": ["Everyday Culture", "Food"],
       "cat": "Everyday Culture · Food",
       "title": "Kimjang: The Days When Families Make Winter Together",
-      "lead": "One day in late autumn, relatives who live far apart gather around a mountain of cabbages. They have come to make the winter's kimchi together. This is kimjang.",
+      "lead": "Korea has a forecast that tells you when to make kimchi. On that day the whole family gathers around a mountain of cabbages.",
       "desc": "Two days in late autumn for salting cabbages and sharing kimchi.",
       "date": "27 Dec 2026"
     }
@@ -133,7 +133,7 @@
       "kicker": ["문화유산", "고려"],
       "cat": "문화유산 · 고려",
       "title": "팔만대장경, 나무에 새긴 오천만 글자",
-      "lead": "전쟁이 한창일 때 고려 사람들은 나무를 깎아 글자를 새겼다. 8만 장이 넘는 그 나무판이 지금도 가야산 해인사에 꽂혀 있다.",
+      "lead": "1951년, 폭격 명령을 받은 조종사가 폭탄을 떨어뜨리지 않고 돌아섰습니다. 그 아래 절에 8만 장의 나무판이 있었기 때문입니다.",
       "desc": "전쟁 중에 새긴 8만여 장의 나무판을 바람이 지켜 왔다.",
       "date": "2026.12.27"
     },
@@ -141,7 +141,7 @@
       "kicker": ["Heritage", "Goryeo"],
       "cat": "Heritage · Goryeo",
       "title": "The Tripitaka Koreana: Fifty Million Characters Carved in Wood",
-      "lead": "In the middle of a war, the people of Goryeo cut wood and carved words into it. More than eighty thousand of those blocks still stand on their shelves at Haeinsa Temple.",
+      "lead": "In 1951 a pilot with orders to bomb turned back without dropping anything. In the temple below were more than eighty thousand blocks of carved wood.",
       "desc": "Eighty thousand woodblocks, carved in wartime and kept safe by moving air.",
       "date": "27 Dec 2026"
     }
@@ -154,7 +154,7 @@
       "kicker": ["생활문화", "집"],
       "cat": "생활문화 · 집",
       "title": "온돌, 방바닥에서 시작된 한국의 집",
-      "lead": "한국의 집에 들어가면 신을 벗는다. 겨울이면 바닥이 따뜻하다. 그 바닥 아래에는 2천 년 넘게 이어진 불의 길이 있다.",
+      "lead": "부엌에서 밥을 짓는데 옆방 바닥이 따뜻해집니다. 온돌은 불 하나로 두 가지 일을 하던 집의 지혜입니다.",
       "desc": "신을 벗고 바닥에 앉는 생활은 따뜻한 돌에서 시작되었다.",
       "date": "2026.12.27"
     },
@@ -162,7 +162,7 @@
       "kicker": ["Everyday Culture", "Home"],
       "cat": "Everyday Culture · Home",
       "title": "Ondol: The Korean Home Begins with the Floor",
-      "lead": "You take off your shoes when you enter a Korean home. In winter the floor is warm. Beneath it runs an idea more than two thousand years old: a path for fire.",
+      "lead": "Someone cooks rice in the kitchen, and the floor of the next room grows warm. For centuries, one fire did two jobs in a Korean home.",
       "desc": "Taking off your shoes and sitting on the floor began with warm stones.",
       "date": "27 Dec 2026"
     }
