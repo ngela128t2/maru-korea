@@ -40,10 +40,10 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* Masthead. The strip below it is a maru floor: long joists, short boards. */
 .site-header { padding-top: 1.1rem; }
-.site-header .wrap { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 2rem; padding-bottom: .9rem; }
+.site-header .wrap { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 1rem; padding-bottom: .9rem; }
 .brand { font-weight: 700; font-size: 1.6rem; line-height: 1.2; color: var(--ink); text-decoration: none; }
 .brand small { font: 400 .875rem/1.4 var(--sans); color: var(--soft); margin-left: .6rem; }
-.site-nav { display: flex; flex-wrap: wrap; gap: 0 1rem; margin-left: auto; font: 500 .9375rem/1.4 var(--sans); }
+.site-nav { display: flex; flex-wrap: wrap; gap: 0 .95rem; margin-left: auto; font: 500 .9375rem/1.4 var(--sans); }
 .site-nav a { color: var(--ink); text-decoration: none; padding: .5rem 0; }
 .site-nav a:hover, .site-nav a[aria-current] { color: var(--pine); text-decoration: underline; text-decoration-thickness: 2px; }
 .lang-switch { border-left: 1px solid var(--line); padding-left: 1rem !important; }

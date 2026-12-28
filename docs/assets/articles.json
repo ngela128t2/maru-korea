@@ -1,5 +1,26 @@
 [
   {
+    "slug": "kimchi",
+    "ts": "2026-12-28T22",
+    "img": "kimchi-photo.jpg",
+    "ko": {
+      "kicker": ["음식", "발효"],
+      "cat": "음식 · 발효",
+      "title": "김치, 처음부터 빨갛지는 않았다",
+      "lead": "1600년대 말의 한 책에는 김치가 열한 가지 나옵니다. 그런데 고추를 넣은 것은 하나도 없습니다.",
+      "desc": "고추 없던 시절의 김치와 항아리 속에서 일하는 유산균 이야기.",
+      "date": "2026.12.28"
+    },
+    "en": {
+      "kicker": ["Food", "Fermentation"],
+      "cat": "Food · Fermentation",
+      "title": "Kimchi Was Not Always Red",
+      "lead": "A Korean book from the late 1600s describes eleven kinds of kimchi. Not one of them contains chilli.",
+      "desc": "Kimchi before chilli, and the bacteria at work in the jar.",
+      "date": "28 Dec 2026"
+    }
+  },
+  {
     "slug": "musin-coup",
     "ts": "2026-12-28T14",
     "img": "musin-coup-photo.jpg",

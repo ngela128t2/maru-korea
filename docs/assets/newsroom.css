@@ -54,7 +54,7 @@
 .rooms { margin-top: 3.5rem; background: var(--tint); }
 .rooms .wrap { padding-block: 2.4rem 2.6rem; }
 .rooms > .wrap > p { max-width: 44rem; }
-.room-list { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.4rem 1.8rem; margin-top: 1.8rem; }
+.room-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem 1.8rem; margin-top: 1.8rem; }
 .room-list h3 { font-size: 1.2rem; margin-bottom: .3rem; }
 .room-list p { font-size: .9375rem; line-height: 1.7; }
 
