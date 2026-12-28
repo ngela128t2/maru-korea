@@ -1,5 +1,26 @@
 [
   {
+    "slug": "musin-coup",
+    "ts": "2026-12-28T14",
+    "img": "musin-coup-photo.jpg",
+    "ko": {
+      "kicker": ["역사", "고려"],
+      "cat": "역사 · 고려",
+      "title": "무신정변, 뺨 한 대가 연 무신의 100년",
+      "lead": "왕이 웃고 신하들도 손뼉을 치며 웃었습니다. 무신들은 얼굴빛이 변했습니다. 사흘 만에 고려의 왕이 바뀌었습니다.",
+      "desc": "불에 탄 수염과 뺨 한 대, 그리고 고려의 주인이 바뀐 밤.",
+      "date": "2026.12.28"
+    },
+    "en": {
+      "kicker": ["History", "Goryeo"],
+      "cat": "History · Goryeo",
+      "title": "The Musin Coup: A Slap and a Century of Military Rule",
+      "lead": "The king laughed, and his courtiers clapped and laughed with him. The soldiers turned pale. Within three days, Goryeo had a new king.",
+      "desc": "A burned beard, a slap, and the night that power changed hands in Goryeo.",
+      "date": "28 Dec 2026"
+    }
+  },
+  {
     "slug": "suwon-hwaseong",
     "ts": "2026-12-28T12",
     "img": "suwon-hwaseong-photo.jpg",
