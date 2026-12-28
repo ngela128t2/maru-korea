@@ -1,5 +1,14 @@
 [
   {
+    "asset": "suwon-hwaseong-photo.jpg",
+    "descriptionKo": "밤에 불을 밝힌 성벽과 그 위의 정자가 소나무와 함께 연못에 비친 모습",
+    "descriptionEn": "A fortress wall and pavilion lit up at night, reflected with pine trees in a pond",
+    "author": "Mathew Schwartz",
+    "source": "https://commons.wikimedia.org/wiki/File:Suwon_Hwaseong_Fortress_(181353281).jpeg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  {
     "asset": "gyeongbokgung-photo.jpg",
     "descriptionKo": "잔잔한 연못에 비친 넓은 기와 누각, 아래층에 줄지어 선 하얀 돌기둥과 뒤편의 산",
     "descriptionEn": "A broad tiled pavilion on rows of pale stone pillars, reflected in a still pond, with a mountain behind",

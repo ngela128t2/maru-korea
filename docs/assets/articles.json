@@ -1,5 +1,26 @@
 [
   {
+    "slug": "suwon-hwaseong",
+    "ts": "2026-12-28T12",
+    "img": "suwon-hwaseong-photo.jpg",
+    "ko": {
+      "kicker": ["장소", "수원"],
+      "cat": "장소 · 수원",
+      "title": "수원화성, 일꾼의 이름까지 책에 남긴 성",
+      "lead": "돌을 다듬은 사람의 이름과 일한 날수가 책에 적혀 있습니다. 170여 년 뒤, 무너진 성을 되살린 것도 그 책이었습니다.",
+      "desc": "품삯을 받은 사람들이 쌓고, 한 권의 책이 되살린 성.",
+      "date": "2026.12.28"
+    },
+    "en": {
+      "kicker": ["Places", "Suwon"],
+      "cat": "Places · Suwon",
+      "title": "Suwon Hwaseong, the Fortress That Remembered Its Workers",
+      "lead": "A book records the names of the craftsmen who built this fortress, and how many days each one worked. More than 170 years later, that same book brought the ruined walls back.",
+      "desc": "Raised by paid workers, and brought back by a book.",
+      "date": "28 Dec 2026"
+    }
+  },
+  {
     "slug": "gyeongbokgung",
     "ts": "2026-12-28T09",
     "img": "gyeongbokgung-photo.jpg",
