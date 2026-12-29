@@ -1,5 +1,131 @@
 [
   {
+    "slug": "simcheong",
+    "ts": "2026-12-29T19:55",
+    "img": "simcheong-photo.jpg",
+    "ko": {
+      "kicker": ["문화유산", "옛이야기"],
+      "cat": "문화유산 · 옛이야기",
+      "title": "심청전, 바다에서 꽃으로 돌아온 딸",
+      "lead": "눈먼 아버지는 지키지 못할 약속을 했고, 딸이 그 약속을 대신 지켰습니다. 그런데 이야기 속에는 그러지 말라고 말리는 사람도 있습니다.",
+      "desc": "쌀 삼백 석의 약속과, 그것을 말린 한 사람.",
+      "date": "2026.12.29"
+    },
+    "en": {
+      "kicker": ["Heritage", "Classic tales"],
+      "cat": "Heritage · Classic tales",
+      "title": "Sim Cheong, the Daughter Who Came Back in a Flower",
+      "lead": "A blind father made a promise he could not keep, and his daughter kept it for him. But someone in the story tells her not to.",
+      "desc": "A promise of three hundred seok of rice, and the one person who objected.",
+      "date": "29 Dec 2026"
+    }
+  },
+  {
+    "slug": "heungbu",
+    "ts": "2026-12-29T19:50",
+    "img": "heungbu-photo.jpg",
+    "ko": {
+      "kicker": ["문화유산", "옛이야기"],
+      "cat": "문화유산 · 옛이야기",
+      "title": "흥부전, 제비 다리 하나로 갈린 형제",
+      "lead": "두 형제가 제비 다리를 고쳐 주었습니다. 한 사람은 부러진 다리를, 한 사람은 자기가 부러뜨린 다리를.",
+      "desc": "제비와 박씨, 그리고 매를 대신 맞으려던 아우.",
+      "date": "2026.12.29"
+    },
+    "en": {
+      "kicker": ["Heritage", "Classic tales"],
+      "cat": "Heritage · Classic tales",
+      "title": "Heungbu and Nolbu: Two Brothers and a Swallow’s Leg",
+      "lead": "Two brothers each mended a swallow’s broken leg. One had found it broken. The other had broken it himself.",
+      "desc": "A swallow, a gourd seed, and a man who offered to be beaten for a fee.",
+      "date": "29 Dec 2026"
+    }
+  },
+  {
+    "slug": "samguk-yusa",
+    "ts": "2026-12-29T19:40",
+    "img": "samguk-yusa-photo.jpg",
+    "ko": {
+      "kicker": ["문화유산", "책"],
+      "cat": "문화유산 · 책",
+      "title": "삼국유사, 역사책이 빠뜨린 이야기를 모은 책",
+      "lead": "곰이 사람이 되고, 임금이 알에서 나옵니다. 이 책은 그런 이야기를 빼지 않고 적었습니다. 이유도 함께 적었습니다.",
+      "desc": "곰과 알과 노래, 그리고 이상한 이야기를 적은 까닭.",
+      "date": "2026.12.29"
+    },
+    "en": {
+      "kicker": ["Heritage", "Books"],
+      "cat": "Heritage · Books",
+      "title": "The Samguk Yusa, a Book of What the Histories Left Out",
+      "lead": "A bear becomes a woman. Kings step out of eggs. This book leaves none of it out, and explains why.",
+      "desc": "A bear, some eggs, fourteen songs, and a reason for writing down marvels.",
+      "date": "29 Dec 2026"
+    }
+  },
+  {
+    "slug": "ilyeon",
+    "ts": "2026-12-29T19:30",
+    "img": "ilyeon-photo.jpg",
+    "ko": {
+      "kicker": ["인물", "고려"],
+      "cat": "인물 · 고려",
+      "title": "일연, 어머니 곁으로 돌아간 일흔여덟의 국존",
+      "lead": "나라에서 가장 높은 승려가 되었을 때 그는 일흔여덟 살이었습니다. 그가 왕에게 청한 것은 어머니 곁으로 보내 달라는 것이었습니다.",
+      "desc": "전쟁의 시대에 옛이야기를 모은 승려, 그리고 닳아 버린 비석.",
+      "date": "2026.12.29"
+    },
+    "en": {
+      "kicker": ["People", "Goryeo"],
+      "cat": "People · Goryeo",
+      "title": "Ilyeon, the National Preceptor Who Went Home to His Mother",
+      "lead": "At seventy-eight he was given the highest rank a monk could hold. What he asked of the king was leave to go home to his mother.",
+      "desc": "The monk who gathered old stories in a time of war, and a stone worn smooth.",
+      "date": "29 Dec 2026"
+    }
+  },
+  {
+    "slug": "uicheon",
+    "ts": "2026-12-29T19:20",
+    "img": "uicheon-photo.jpg",
+    "ko": {
+      "kicker": ["인물", "고려"],
+      "cat": "인물 · 고려",
+      "title": "의천, 편지를 남기고 바다를 건넌 왕자",
+      "lead": "왕의 동생이 사라졌습니다. 남은 것은 편지뿐이었습니다. 그는 이미 송나라로 가는 상선에 타고 있었습니다.",
+      "desc": "책 3,000권을 싣고 돌아온 고려의 왕자 승려.",
+      "date": "2026.12.29"
+    },
+    "en": {
+      "kicker": ["People", "Goryeo"],
+      "cat": "People · Goryeo",
+      "title": "Uicheon, the Prince Who Left a Letter and Crossed the Sea",
+      "lead": "The king’s brother had vanished. He had left letters behind, and was already aboard a merchant ship bound for Song China.",
+      "desc": "The prince and monk who came home with 3,000 books.",
+      "date": "29 Dec 2026"
+    }
+  },
+  {
+    "slug": "mackerel",
+    "ts": "2026-12-29T19:10",
+    "img": "mackerel-photo.jpg",
+    "ko": {
+      "kicker": ["음식", "생선"],
+      "cat": "음식 · 생선",
+      "title": "고등어, 바다 없는 고장의 이름난 생선",
+      "lead": "고등어는 바다에서 잡히는데, 가장 이름난 간고등어는 바다가 없는 안동에서 나옵니다.",
+      "desc": "하루를 걸어 안동에 온 생선과, 갈비라고 불린 생선.",
+      "date": "2026.12.29"
+    },
+    "en": {
+      "kicker": ["Food", "Fish"],
+      "cat": "Food · Fish",
+      "title": "Mackerel: The Famous Fish of a Town Without a Sea",
+      "lead": "Mackerel comes from the sea. Korea’s most famous salted mackerel comes from Andong, a town with no sea at all.",
+      "desc": "A fish that walked a day to Andong, and one that came to be called a rib.",
+      "date": "29 Dec 2026"
+    }
+  },
+  {
     "slug": "sungkyunkwan",
     "ts": "2026-12-29T19",
     "img": "sungkyunkwan-photo.jpg",
@@ -310,7 +436,7 @@
       "cat": "Places · Seoul",
       "title": "Gyeongbokgung, the Great Palace That Lay Empty for 270 Years",
       "lead": "The greatest palace of the Joseon kingdom spent more than half the dynasty as an empty lot. For all that time, bare stone pillars stood by the pond.",
-      "desc": "Named at a feast, burned, left empty and built again: the story of Seoul's main palace.",
+      "desc": "Named at a feast, burned, left empty and built again: the story of Seoul’s main palace.",
       "date": "28 Dec 2026"
     }
   },
@@ -351,7 +477,7 @@
       "kicker": ["History", "Joseon"],
       "cat": "History · Joseon",
       "title": "The Strife of Princes: Brothers at War in a New Kingdom",
-      "lead": "The first king of Joseon cut his widowed daughter's hair with his own hands. The man who had brought this on the family was his son.",
+      "lead": "The first king of Joseon cut his widowed daughter’s hair with his own hands. The man who had brought this on the family was his son.",
       "desc": "He helped found a kingdom and was passed over. How Yi Bang-won became king.",
       "date": "27 Dec 2026"
     }
@@ -394,7 +520,7 @@
       "cat": "Places · Seoul",
       "title": "The Garden Behind Changdeokgung, Where Kings Caught Their Breath",
       "lead": "There is no spot from which you can see this whole garden. You have to cross a rise before the next pond appears.",
-      "desc": "A royal garden that follows the mountain, with a lotus pond and a king's library.",
+      "desc": "A royal garden that follows the mountain, with a lotus pond and a king’s library.",
       "date": "27 Dec 2026"
     }
   },
@@ -414,7 +540,7 @@
       "kicker": ["People", "Joseon"],
       "cat": "People · Joseon",
       "title": "Jang Yeong-sil, from Government Slave to Royal Engineer",
-      "lead": "He was born a slave and built the king's clock. Then a carriage broke, and he vanished from history.",
+      "lead": "He was born a slave and built the king’s clock. Then a carriage broke, and he vanished from history.",
       "desc": "The man who built a clock that struck by itself had been a government slave.",
       "date": "27 Dec 2026"
     }
@@ -498,7 +624,7 @@
       "kicker": ["People", "Goryeo"],
       "cat": "People · Goryeo",
       "title": "Wang Geon, the Man Who Put a Divided Land Back Together",
-      "lead": "The name “Korea” comes from Goryeo. The man who founded that kingdom began as another ruler's general, and once barely escaped a battle with his life.",
+      "lead": "The name “Korea” comes from Goryeo. The man who founded that kingdom began as another ruler’s general, and once barely escaped a battle with his life.",
       "desc": "The founder of Goryeo recovered from a crushing defeat by winning people over.",
       "date": "27 Dec 2026"
     }
@@ -525,8 +651,8 @@
       ],
       "cat": "History · Hangul",
       "title": "How Hangul Began with Twenty-Eight Letters",
-      "lead": "The square letters on Seoul's shop signs come with something rare: a record of who made them, when, and how. The royal annals and one printed book explain their shapes.",
-      "desc": "King Sejong's twenty-eight letters started from the shape of the speaking mouth.",
+      "lead": "The square letters on Seoul’s shop signs come with something rare: a record of who made them, when, and how. The royal annals and one printed book explain their shapes.",
+      "desc": "King Sejong’s twenty-eight letters started from the shape of the speaking mouth.",
       "date": "27 Dec 2026"
     }
   }

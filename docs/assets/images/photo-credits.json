@@ -1,5 +1,62 @@
 [
   {
+    "asset": "simcheong-photo.jpg",
+    "descriptionKo": "무대 위에서 흰 도포에 갓을 쓴 심 봉사와 붉은 치마의 왕후 심청이 마주 앉아 손을 뻗는 장면",
+    "descriptionEn": "On stage, blind Sim in a white robe and horsehair hat and Sim Cheong as queen in a red skirt reach out to each other",
+    "author": "Korea.net / 해외문화홍보원",
+    "authorEn": "Korea.net / Korean Culture and Information Service",
+    "source": "https://commons.wikimedia.org/wiki/File:The_National_Theater_of_Korea_Simcheongga.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  {
+    "asset": "heungbu-photo.jpg",
+    "descriptionKo": "어두운 무대에서 흰 한복을 입은 소리꾼이 노래하고 갓을 쓴 고수가 북을 치는 판소리 공연",
+    "descriptionEn": "Pansori on a dark stage: a singer in white hanbok performs while a drummer in a horsehair hat keeps the beat",
+    "author": "Brian Negin",
+    "source": "https://commons.wikimedia.org/wiki/File:Korean_music-Pansori-Heungbuga-01.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "asset": "samguk-yusa-photo.jpg",
+    "descriptionKo": "펼쳐 놓은 옛 목판본 『삼국유사』. 누런 종이에 한자가 세로로 찍혀 있다",
+    "descriptionEn": "An old woodblock-printed copy of the Samguk yusa lying open, with columns of Chinese characters on yellowed paper",
+    "author": "국가유산청",
+    "authorEn": "Korea Heritage Service",
+    "source": "https://commons.wikimedia.org/wiki/File:%EC%82%BC%EA%B5%AD%EC%9C%A0%EC%82%AC_%EA%B6%8C1~2_04.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "asset": "ilyeon-photo.jpg",
+    "descriptionKo": "파란 하늘 아래 물가에 넓게 솟은 회색 바위 벼랑, 군위 학소대",
+    "descriptionEn": "Haksodae, a broad grey cliff rising beside the water under a blue sky in Gunwi",
+    "author": "Dittwjfsdgkvkdjg",
+    "source": "https://commons.wikimedia.org/wiki/File:GW-SY-Kav2-Haksodae.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "asset": "uicheon-photo.jpg",
+    "descriptionKo": "냇물 위에 둥근 무지개 모양으로 놓인 돌다리 승선교. 다리 아래로 멀리 누각이 보인다",
+    "descriptionEn": "Seungseongyo, a round-arched stone bridge over a stream, with a pavilion visible beneath the arch",
+    "author": "Steve46814",
+    "source": "https://commons.wikimedia.org/wiki/File:Seonamsa_Seungseongyo_11-06765.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "asset": "mackerel-photo.jpg",
+    "descriptionKo": "흰 접시에 놓인 고등어 한 마리. 배를 갈라 펼치고 굵은소금을 뿌렸다",
+    "descriptionEn": "A split mackerel sprinkled with coarse salt on a white plate",
+    "author": "국립국어원",
+    "authorEn": "National Institute of Korean Language",
+    "source": "https://commons.wikimedia.org/wiki/File:Godeungeo_jaban_(salted_chub_mackerel).jpg",
+    "license": "CC BY-SA 2.0 KR",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/kr"
+  },
+  {
     "asset": "sungkyunkwan-photo.jpg",
     "descriptionKo": "넓은 뜰 너머로 보이는 성균관의 강의실 명륜당 기와 건물",
     "descriptionEn": "Myeongnyundang, the tiled lecture hall of Sungkyunkwan, seen across a wide courtyard",
