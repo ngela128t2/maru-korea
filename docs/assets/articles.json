@@ -550,16 +550,16 @@
     "ts": "2026-12-27T15",
     "img": "kimjang-photo.jpg",
     "ko": {
-      "kicker": ["생활문화", "음식"],
-      "cat": "생활문화 · 음식",
+      "kicker": ["음식", "겨울"],
+      "cat": "음식 · 겨울",
       "title": "김장, 겨울을 함께 담그는 날",
       "lead": "한국에는 김치 담그기 좋은 날을 알려 주는 예보가 있습니다. 배추 앞에 온 가족이 모이는 날, 김장입니다.",
       "desc": "배추를 절이고 김치를 나누는 늦가을의 이틀.",
       "date": "2026.12.27"
     },
     "en": {
-      "kicker": ["Everyday Culture", "Food"],
-      "cat": "Everyday Culture · Food",
+      "kicker": ["Food", "Winter"],
+      "cat": "Food · Winter",
       "title": "Kimjang: The Days When Families Make Winter Together",
       "lead": "Korea has a forecast that tells you when to make kimchi. On that day the whole family gathers around a mountain of cabbages.",
       "desc": "Two days in late autumn for salting cabbages and sharing kimchi.",
