@@ -44,6 +44,7 @@ a:hover { text-decoration-thickness: 2px; }
 .brand { font-weight: 700; font-size: 1.6rem; line-height: 1.2; color: var(--ink); text-decoration: none; }
 .brand small { font: 400 .875rem/1.4 var(--sans); color: var(--soft); margin-left: .6rem; }
 .site-nav { display: flex; flex-wrap: wrap; gap: 0 .95rem; margin-left: auto; font: 500 .9375rem/1.4 var(--sans); }
+html[lang="en"] .site-nav { column-gap: .8rem; }
 .site-nav a { color: var(--ink); text-decoration: none; padding: .5rem 0; }
 .site-nav a:hover, .site-nav a[aria-current] { color: var(--pine); text-decoration: underline; text-decoration-thickness: 2px; }
 .lang-switch { border-left: 1px solid var(--line); padding-left: 1rem !important; }

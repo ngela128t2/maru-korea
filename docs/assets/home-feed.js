@@ -37,7 +37,7 @@
       p.append((lang === "en" ? "Illustration: " : "그림: ") + c.author);
       return p;
     }
-    p.append(lang === "en" ? "Photo: " : "사진: ", anchor(c.source, c.author), " · ", anchor(c.licenseUrl || c.source, c.license));
+    p.append(lang === "en" ? "Photo: " : "사진: ", anchor(c.source, (lang === "en" && c.authorEn) || c.author), " · ", anchor(c.licenseUrl || c.source, c.license));
     return p;
   }
   function heading(level, item) {

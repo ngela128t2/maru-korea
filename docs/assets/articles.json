@@ -1,5 +1,236 @@
 [
   {
+    "slug": "sungkyunkwan",
+    "ts": "2026-12-29T19",
+    "img": "sungkyunkwan-photo.jpg",
+    "ko": {
+      "kicker": ["배움", "조선"],
+      "cat": "배움 · 조선",
+      "title": "성균관, 밥을 먹어야 출석이던 학교",
+      "lead": "새벽 북소리에 일어나고, 아침저녁 식당에서 출석을 찍었습니다. 이 학교 학생들에게는 밥을 굶는 것도 하나의 의견이었습니다.",
+      "desc": "식당에 출석부가 있던 조선 최고의 학교, 유생들의 하루.",
+      "date": "2026.12.29"
+    },
+    "en": {
+      "kicker": ["Learning", "Joseon"],
+      "cat": "Learning · Joseon",
+      "title": "Sungkyunkwan, the School Where Dinner Was Attendance",
+      "lead": "They got up to a drum before dawn and signed in at the dining hall. At this school even going without dinner was a way of speaking.",
+      "desc": "A day in the life of Joseon’s highest school, where the roll was kept in the dining hall.",
+      "date": "29 Dec 2026"
+    }
+  },
+  {
+    "slug": "gwageo",
+    "ts": "2026-12-29T18",
+    "img": "gwageo-photo.jpg",
+    "ko": {
+      "kicker": ["배움", "시험"],
+      "cat": "배움 · 시험",
+      "title": "과거, 서른세 자리를 향한 먼 길",
+      "lead": "3년에 한 번, 합격자는 서른세 명. 조선의 선비들은 이 시험에 청춘을 걸었고, 때로는 평생을 걸었습니다.",
+      "desc": "서른세 명을 뽑던 시험과 답안지를 먼저 내려던 선비들.",
+      "date": "2026.12.29"
+    },
+    "en": {
+      "kicker": ["Learning", "Examinations"],
+      "cat": "Learning · Examinations",
+      "title": "The Gwageo: A Long Road to Thirty-Three Places",
+      "lead": "Once every three years, thirty-three men passed. The scholars of Joseon gave this examination their youth, and sometimes their whole lives.",
+      "desc": "An examination for thirty-three, and the scholars who raced to hand in first.",
+      "date": "29 Dec 2026"
+    }
+  },
+  {
+    "slug": "hwarang",
+    "ts": "2026-12-29T17",
+    "img": "hwarang-photo.jpg",
+    "ko": {
+      "kicker": ["배움", "신라"],
+      "cat": "배움 · 신라",
+      "title": "화랑도, 돌에 새긴 신라 젊은이들의 약속",
+      "lead": "1400년 전, 두 젊은이가 돌에 약속을 새겼습니다. 3년 안에 이 책들을 모두 익히겠다고.",
+      "desc": "3년의 공부 계획을 돌에 새긴 두 젊은이와 꽃 같은 화랑들.",
+      "date": "2026.12.29"
+    },
+    "en": {
+      "kicker": ["Learning", "Silla"],
+      "cat": "Learning · Silla",
+      "title": "The Hwarang, and a Promise Carved in Stone",
+      "lead": "Fourteen hundred years ago two young men carved a promise in stone. Within three years, it said, they would master these books.",
+      "desc": "Two young men who carved a study plan in stone, and the Hwarang, “men like flowers”.",
+      "date": "29 Dec 2026"
+    }
+  },
+  {
+    "slug": "king-munmu",
+    "ts": "2026-12-29T16",
+    "img": "king-munmu-photo.jpg",
+    "ko": {
+      "kicker": ["인물", "신라"],
+      "cat": "인물 · 신라",
+      "title": "문무왕, 바다의 용이 되려 한 임금",
+      "lead": "평생 전쟁을 치른 왕은 큰 무덤을 바라지 않았습니다. 바다에 묻히면 용이 되겠다고 했습니다.",
+      "desc": "동맹과 싸워 통일을 마친 왕, 그리고 바다 위의 바위 무덤.",
+      "date": "2026.12.29"
+    },
+    "en": {
+      "kicker": ["People", "Silla"],
+      "cat": "People · Silla",
+      "title": "King Munmu, Who Wished to Become a Dragon of the Sea",
+      "lead": "The king had spent his life at war. He did not want a great tomb. Bury me in the sea, he said, and I will become a dragon.",
+      "desc": "A king who fought his own ally, and a tomb of rock in the sea.",
+      "date": "29 Dec 2026"
+    }
+  },
+  {
+    "slug": "gukbap",
+    "ts": "2026-12-29T15",
+    "img": "gukbap-photo.jpg",
+    "ko": {
+      "kicker": ["음식", "장터"],
+      "cat": "음식 · 장터",
+      "title": "국밥, 장터가 만든 한 그릇",
+      "lead": "장터에서는 상을 차릴 틈이 없었습니다. 밥과 국이 한 그릇에서 만난 데에는 이유가 있습니다.",
+      "desc": "주막에서 도심까지, 국물을 부었다 따르는 까닭.",
+      "date": "2026.12.29"
+    },
+    "en": {
+      "kicker": ["Food", "Market food"],
+      "cat": "Food · Market food",
+      "title": "Gukbap, the Bowl the Marketplace Made",
+      "lead": "A market had no time to lay a table. There is a reason the rice and the soup ended up in one bowl.",
+      "desc": "From tavern to city street, and why the broth is poured in and out.",
+      "date": "29 Dec 2026"
+    }
+  },
+  {
+    "slug": "bibimbap",
+    "ts": "2026-12-29T14",
+    "img": "bibimbap-photo.jpg",
+    "ko": {
+      "kicker": ["음식", "한 그릇"],
+      "cat": "음식 · 한 그릇",
+      "title": "비빔밥, 원래는 비벼서 내던 밥",
+      "lead": "비빔밥을 처음 적은 요리책에는 숟가락으로 비비라는 말이 없습니다. 상에 오를 때 이미 비벼져 있었기 때문입니다.",
+      "desc": "고추장이 없던 첫 비빔밥과 고장마다 다른 한 그릇.",
+      "date": "2026.12.29"
+    },
+    "en": {
+      "kicker": ["Food", "One bowl"],
+      "cat": "Food · One bowl",
+      "title": "Bibimbap Used to Arrive Already Mixed",
+      "lead": "The first cookbook to describe bibimbap does not tell you to pick up a spoon and mix. It came to the table mixed already.",
+      "desc": "The first bibimbap, without chilli paste, and a different bowl in every town.",
+      "date": "29 Dec 2026"
+    }
+  },
+  {
+    "slug": "battle-of-salsu",
+    "ts": "2026-12-29T13",
+    "img": "battle-of-salsu-photo.jpg",
+    "ko": {
+      "kicker": ["역사", "고구려"],
+      "cat": "역사 · 고구려",
+      "title": "살수대첩, 시 한 편으로 흔든 30만 대군",
+      "lead": "적장에게 보낸 시는 칭찬으로 시작합니다. 마지막 줄에 이르러야 그것이 경고라는 것을 알게 됩니다.",
+      "desc": "일곱 번 져 주고 시 한 편을 보낸 장군, 을지문덕.",
+      "date": "2026.12.29"
+    },
+    "en": {
+      "kicker": ["History", "Goguryeo"],
+      "cat": "History · Goguryeo",
+      "title": "The Battle of Salsu: A Poem Sent to 300,000 Men",
+      "lead": "The poem he sent to the enemy general begins with praise. Only in the last line does it turn into a warning.",
+      "desc": "Eulji Mundeok, the general who lost seven times and sent a poem.",
+      "date": "29 Dec 2026"
+    }
+  },
+  {
+    "slug": "king-suro",
+    "ts": "2026-12-29T12",
+    "img": "king-suro-photo.jpg",
+    "ko": {
+      "kicker": ["인물", "가야"],
+      "cat": "인물 · 가야",
+      "title": "수로왕, 노래로 맞이한 가야의 임금",
+      "lead": "산봉우리에서 목소리가 들렸습니다. 흙을 파며 노래하고 춤을 추라, 그러면 임금을 만나리라.",
+      "desc": "거북이 노래와 황금 알 여섯 개, 돌탑을 싣고 온 왕비.",
+      "date": "2026.12.29"
+    },
+    "en": {
+      "kicker": ["People", "Gaya"],
+      "cat": "People · Gaya",
+      "title": "King Suro of Gaya, the King Who Was Sung to Earth",
+      "lead": "A voice came from the hilltop. Dig the earth, it said, and sing, and dance, and you will meet your king.",
+      "desc": "A turtle song, six golden eggs, and a queen who brought a stone pagoda.",
+      "date": "29 Dec 2026"
+    }
+  },
+  {
+    "slug": "jumong",
+    "ts": "2026-12-29T11",
+    "img": "jumong-photo.jpg",
+    "ko": {
+      "kicker": ["인물", "고구려"],
+      "cat": "인물 · 고구려",
+      "title": "주몽, 활 하나로 나라를 세운 사람",
+      "lead": "앞에는 강, 뒤에는 쫓아오는 군사. 활 잘 쏘는 청년은 강물에 대고 자기가 누구인지 외쳤습니다.",
+      "desc": "버려진 알과 야윈 명마, 그리고 물고기가 놓은 다리.",
+      "date": "2026.12.29"
+    },
+    "en": {
+      "kicker": ["People", "Goguryeo"],
+      "cat": "People · Goguryeo",
+      "title": "Jumong, the Archer Who Founded a Kingdom",
+      "lead": "A river in front, soldiers behind. The young archer called out to the water and told it who he was.",
+      "desc": "An abandoned egg, a fine horse gone thin, and a bridge made by fish.",
+      "date": "29 Dec 2026"
+    }
+  },
+  {
+    "slug": "park-hyeokgeose",
+    "ts": "2026-12-29T10",
+    "img": "park-hyeokgeose-photo.jpg",
+    "ko": {
+      "kicker": ["인물", "신라"],
+      "cat": "인물 · 신라",
+      "title": "박혁거세, 우물가의 알에서 나온 신라의 첫 임금",
+      "lead": "우물가에 흰 말 한 마리가 무릎을 꿇고 있었습니다. 사람들이 다가가자 말은 하늘로 올라가고, 그 자리에 알이 남았습니다.",
+      "desc": "흰 말과 자줏빛 알, 그리고 다섯 무덤에 묻혔다는 왕.",
+      "date": "2026.12.29"
+    },
+    "en": {
+      "kicker": ["People", "Silla"],
+      "cat": "People · Silla",
+      "title": "Park Hyeokgeose, the First King of Silla, Born from an Egg by a Well",
+      "lead": "A white horse was kneeling by a well. As people came near it rose into the sky, and where it had knelt there was an egg.",
+      "desc": "A white horse, a purple egg, and a king said to lie in five graves.",
+      "date": "29 Dec 2026"
+    }
+  },
+  {
+    "slug": "eulsa-treaty",
+    "ts": "2026-12-29T09",
+    "img": "eulsa-treaty-photo.jpg",
+    "ko": {
+      "kicker": ["역사", "대한제국"],
+      "cat": "역사 · 대한제국",
+      "title": "을사늑약, 황제가 도장을 찍지 않은 조약",
+      "lead": "1905년 11월의 어느 밤, 총을 든 군인들이 궁을 에워쌌습니다. 그날 맺었다는 조약에 황제는 끝내 도장을 찍지 않았습니다.",
+      "desc": "중명전의 하룻밤과 헤이그의 닫힌 문, 끝내 동의하지 않은 황제.",
+      "date": "2026.12.29"
+    },
+    "en": {
+      "kicker": ["History", "Korean Empire"],
+      "cat": "History · Korean Empire",
+      "title": "The Eulsa Treaty the Emperor Never Sealed",
+      "lead": "One night in November 1905, armed soldiers surrounded a palace in Seoul. The emperor never put his seal to the treaty that came out of it.",
+      "desc": "One night at Jungmyeongjeon, a closed door in The Hague, and an emperor who never agreed.",
+      "date": "29 Dec 2026"
+    }
+  },
+  {
     "slug": "kimchi",
     "ts": "2026-12-28T22",
     "img": "kimchi-photo.jpg",

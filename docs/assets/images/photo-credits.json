@@ -1,5 +1,108 @@
 [
   {
+    "asset": "sungkyunkwan-photo.jpg",
+    "descriptionKo": "넓은 뜰 너머로 보이는 성균관의 강의실 명륜당 기와 건물",
+    "descriptionEn": "Myeongnyundang, the tiled lecture hall of Sungkyunkwan, seen across a wide courtyard",
+    "author": "GN Coordinator",
+    "source": "https://commons.wikimedia.org/wiki/File:Myeongnyundang.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "asset": "gwageo-photo.jpg",
+    "descriptionKo": "기와 건물과 너른 마당에 사람들이 모여 과거를 치르는 장면을 그린 조선 시대 채색화",
+    "descriptionEn": "Joseon-period colour painting of people gathered in the courtyards of tiled buildings for a state examination",
+    "author": "국립중앙박물관",
+    "authorEn": "National Museum of Korea",
+    "source": "https://commons.wikimedia.org/wiki/File:%ED%95%A8%ED%9D%A5%EC%97%90%EC%84%9C%EC%9D%98_%EA%B3%BC%EA%B1%B0%EC%8B%9C%ED%97%98_(Hamhung_Gwageo_Exams).jpg",
+    "license": "KOGL Type 1",
+    "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do"
+  },
+  {
+    "asset": "hwarang-photo.jpg",
+    "descriptionKo": "흰 바탕에 놓인 길쭉한 갈색 돌 임신서기석. 작은 한자가 세로로 새겨져 있다",
+    "descriptionEn": "The Imsin Vow Stone, a long brown stone carved with small Chinese characters, on a white background",
+    "author": "국립중앙박물관",
+    "authorEn": "National Museum of Korea",
+    "source": "https://commons.wikimedia.org/wiki/File:%EC%9E%84%EC%8B%A0%EC%84%9C%EA%B8%B0%EC%84%9D.jpg",
+    "license": "KOGL Type 1",
+    "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do"
+  },
+  {
+    "asset": "king-munmu-photo.jpg",
+    "descriptionKo": "햇빛이 반짝이는 동해 바다 위로 낮게 솟은 문무대왕릉 바위섬과 해변의 파도",
+    "descriptionEn": "Sunlight on the East Sea, with the low rock islet of King Munmu’s tomb on the horizon and waves on the beach",
+    "author": "손묵광",
+    "source": "https://commons.wikimedia.org/wiki/File:%EB%AC%B8%EB%AC%B4%EB%8C%80%EC%99%95%EB%A6%89%EC%9D%98_%EC%B2%9C%EB%85%84%EC%9D%98_%EB%B9%9B.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "asset": "gukbap-photo.jpg",
+    "descriptionKo": "검은 뚝배기에 담긴 뽀얀 돼지국밥. 송송 썬 파가 떠 있고 옆에 수저와 반찬이 놓여 있다",
+    "descriptionEn": "Milky pork soup with rice in a black earthenware bowl, topped with chopped spring onion, with cutlery and side dishes",
+    "author": "Tmannya",
+    "source": "https://commons.wikimedia.org/wiki/File:%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A51.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "asset": "bibimbap-photo.jpg",
+    "descriptionKo": "검은 돌솥에 담긴 비빔밥. 당근과 시금치, 콩나물, 버섯이 가지런하고 가운데 달걀노른자가 놓여 있다",
+    "descriptionEn": "Bibimbap in a black stone bowl: carrot, spinach, bean sprouts and mushrooms in neat sections around an egg yolk",
+    "author": "Sous Chef",
+    "source": "https://commons.wikimedia.org/wiki/File:Dolsot-bibimbap.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "asset": "battle-of-salsu-photo.jpg",
+    "descriptionKo": "흰 말을 탄 고구려 장수가 칼을 들고 말 탄 적병 사이로 달려드는 전투 그림",
+    "descriptionEn": "Painting of a Goguryeo commander on a white horse charging with raised sword among enemy riders",
+    "author": "전쟁기념관 오픈아카이브",
+    "authorEn": "War Memorial of Korea Open Archives",
+    "source": "https://commons.wikimedia.org/wiki/File:Documentary_painting_of_the_Battle_of_Salsu.jpg",
+    "license": "KOGL Type 1",
+    "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do"
+  },
+  {
+    "asset": "king-suro-photo.jpg",
+    "descriptionKo": "붉은 문에 태극무늬가 그려진 김해 수로왕릉의 기와 문과 파란 하늘",
+    "descriptionEn": "Tiled gate with taegeuk symbols on its red doors at the Royal Tomb of King Suro in Gimhae, under a blue sky",
+    "author": "xiquinhosilva",
+    "source": "https://commons.wikimedia.org/wiki/File:Royal_Tomb_of_King_Suro_-_55330526837.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "asset": "jumong-photo.jpg",
+    "descriptionKo": "돌계단 위로 석상들이 늘어서 있고 그 뒤로 둥근 봉분이 보이는 평양의 동명왕릉",
+    "descriptionEn": "Stone figures line the steps to a round grass mound at the Tomb of King Dongmyeong in Pyongyang",
+    "author": "Sgnpkd",
+    "source": "https://commons.wikimedia.org/wiki/File:Tomb_of_King_Tongmyong.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "asset": "park-hyeokgeose-photo.jpg",
+    "descriptionKo": "나무 그늘이 드리운 경주 오릉의 숲과 잔디밭, 멀리 붉은 기둥의 건물",
+    "descriptionEn": "Shaded lawns and trees at the Oreung tombs in Gyeongju, with red-pillared buildings beyond",
+    "author": "국가유산청",
+    "authorEn": "Korea Heritage Service",
+    "source": "https://commons.wikimedia.org/wiki/File:%EA%B2%BD%EC%A3%BC_%EC%98%A4%EB%A6%89.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "asset": "eulsa-treaty-photo.jpg",
+    "descriptionKo": "가을날의 중명전. 붉은 벽돌로 지은 2층 건물 옆에 노란 은행나무가 서 있다",
+    "descriptionEn": "Jungmyeongjeon in autumn: a two-storey red-brick hall beside a yellow ginkgo tree",
+    "author": "HiHoHo",
+    "source": "https://commons.wikimedia.org/wiki/File:%EC%A4%91%EB%AA%85%EC%A0%84%EC%9D%98_%EA%B0%80%EC%9D%84.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
     "asset": "kimchi-photo.jpg",
     "descriptionKo": "놋그릇에 담긴 깍두기. 네모나게 썬 무에 붉은 고춧가루 양념이 배어 있다",
     "descriptionEn": "Kkakdugi, cubes of radish coated in red chilli seasoning, in a brass bowl",
